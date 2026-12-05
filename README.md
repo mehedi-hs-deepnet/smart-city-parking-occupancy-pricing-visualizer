@@ -77,7 +77,7 @@ The project includes a modern, interactive dashboard built with **Streamlit and 
 
 <!-- Replace the image path with your actual screenshot path -->
 <p align="center">
-  <img src="docs/ss 1.png" alt="Smart City Parking Dashboard Overview" width="100%" />
+  <img src="docs/screenshots/ss 1.png" alt="Smart City Parking Dashboard Overview" width="100%" />
 </p>
 
 <p align="center">
