@@ -1,0 +1,3 @@
+# Question: Why did you choose this dataset?
+## answer :- 
+We selected a synthetic Smart City Parking Sensor Dataset containing 28,800 hourly observations from 40 parking facilities across 10 urban zones over 30 days. It includes parking occupancy, parking fees, facility capacity, parking duration, geographical coordinates, estimated revenue, and traffic congestion indicators. We chose this dataset because it supports all five stages of our Visual Analytics Pipeline, including data preprocessing, multidimensional visualization, geospatial analysis, interactive dashboard development, and statistical analytics.

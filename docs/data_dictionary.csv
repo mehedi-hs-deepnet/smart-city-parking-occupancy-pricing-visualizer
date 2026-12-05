@@ -1,0 +1,18 @@
+column,description,example
+event_id,Unique observation identifier,E000001
+timestamp,Date and hour of sensor observation,2026-01-01 00:00:00
+facility_id,Unique parking facility identifier,P001
+zone_id,Parking zone code,Z01
+zone_name,Human-readable zone name,Central Business District
+block_id,Synthetic city-block identifier,Z01-B01
+latitude / longitude,Simulated facility coordinates,23.780000 / 90.410000
+capacity,Total number of parking bays,85
+occupied_bays,Sensor-reported occupied bays; intentionally missing in some rows,52
+hourly_rate_bdt,Synthetic dynamic hourly parking rate in BDT; some missing/anomalous values,62.50
+base_hourly_rate_bdt,Facility baseline hourly rate in BDT,50.00
+avg_duration_min,Average parking duration in minutes; includes a few anomalies,91.20
+traffic_congestion_index,Simulated congestion index from 0 to 100,63.40
+estimated_revenue_bdt,"Synthetic estimated revenue, not audited revenue","3,550.00"
+is_weekend,"1 if Saturday/Sunday, otherwise 0",0
+day_of_week,Day name,Thursday
+hour,"Hour of day, 0–23",9
